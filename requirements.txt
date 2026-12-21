@@ -1,0 +1,24 @@
+# JARVIS requires Python 3.12 (pyaudio ships no wheels for 3.13+; stdlib audioop was removed in 3.13)
+pyaudio
+google-genai
+google-generativeai
+pillow
+requests
+beautifulsoup4
+playwright
+pyautogui
+pyperclip
+opencv-python
+numpy
+mss
+psutil
+send2trash
+comtypes
+pycaw
+win10toast
+ddgs
+youtube-transcript-api
+pyttsx3
+SpeechRecognition
+PySide6-Essentials
+audioop-lts; python_version >= "3.13"
