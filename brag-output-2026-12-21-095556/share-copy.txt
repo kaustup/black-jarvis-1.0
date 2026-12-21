@@ -1,0 +1,1 @@
+I gave my PC a voice. JARVIS listens, talks back, and actually does things — weather, browser, files, code, reminders. github.com/kaustup/black-jarvis-1.0
